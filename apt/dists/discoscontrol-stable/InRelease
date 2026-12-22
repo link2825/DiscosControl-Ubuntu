@@ -1,0 +1,27 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: DiscosControl
+Label: DiscosControl Ubuntu
+Suite: discoscontrol-stable
+Codename: discoscontrol-stable
+Architectures: amd64
+Components: main
+Date: Tue, 22 Dec 2026 19:54:03 GMT
+SHA256:
+ 4b2179e71fc8f4694e712b3e48f0a0c78b59608f22e019b6ae334bf6dd8c940c 1350 main/binary-amd64/Packages
+ 02ec226088f32f44b3df55a0cf4af33c8df70cc975b31a20b3c89bf08b15f3bf 863 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCAAdFiEEOCQ3if8D/2qgK1/QfX2j2vNpwbAFAmsq1XUACgkQfX2j2vNp
+wbDvzgv/YJv0/w5gNBkZjixUFBV0Ikkah/yW+4yR/58zvGO4WELg+J31AK8NqWPc
+r8QFss8vbdN8JTcvAz6LocnoEoWYOL9evw9JgCghIEHEF6GWEYy1WbbklfxHSW3m
+mJhA4aOT0mGQlj4EbsCK2MOtAPnIa6vE7bXaIRxGHtKtlr+tfwCdmuiwweZes0hH
+S5AZL8dW1tfI0SDmLkoYrwVocBeLpgxoboyRv2ZYIzlzyO/5VTEIdCA09Js85N7E
+SCmMPwmhv/LEFdmeu13zGXdZ8jDqyQVM5/fLW42AJx3QTvgfiUO5Dk6425umFykX
+nV6lPDnpBUip02O3GOb66s6NkadHkVYYN/CljM5GlLdzRFLBQTIitPAS/TIZLTOA
+22jF5L50xy3QME71WEnpyjQjGZON5q4W7OmcPW/x99whVhMKkGRBPMaThIqSQydy
+d9KhDycfByWw6NjcoyIo201y2lMfN2+93D0YQWUreSGnNUOKpOeiFjXq73bNZHcj
+bqXQLk6Q
+=skX/
+-----END PGP SIGNATURE-----

@@ -1,0 +1,10 @@
+Origin: DiscosControl
+Label: DiscosControl Ubuntu
+Suite: discoscontrol-stable
+Codename: discoscontrol-stable
+Architectures: amd64
+Components: main
+Date: Tue, 22 Dec 2026 19:54:03 GMT
+SHA256:
+ 4b2179e71fc8f4694e712b3e48f0a0c78b59608f22e019b6ae334bf6dd8c940c 1350 main/binary-amd64/Packages
+ 02ec226088f32f44b3df55a0cf4af33c8df70cc975b31a20b3c89bf08b15f3bf 863 main/binary-amd64/Packages.gz

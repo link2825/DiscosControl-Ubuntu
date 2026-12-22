@@ -1,0 +1,22 @@
+Package: discos-usb
+Version: 0.6.0-1
+Architecture: amd64
+Maintainer: Servicios profesionales en informática
+Installed-Size: 8781
+Depends: python3 (>= 3.12), python3-pyside6.qtwidgets (>= 6.8), qt6-wayland, qt6-qpa-plugins, xwayland, libxcb-cursor0, udisks2, util-linux, fdisk, gdisk, udev, libarchive13t64, 7zip, wimtools, btrfs-progs, xfsprogs, mtools, e2fsprogs, dosfstools, exfatprogs, ntfs-3g, smartmontools, pkexec, libgtkmm-3.0-1t64, libparted2t64 (>= 3.6), libparted-fs-resize0t64 (>= 3.6), libstdc++6 (>= 13.1), libc6 (>= 2.38), libuuid1, apt, init-system-helpers, libudfread3, libiso9660-12
+Filename: pool/main/d/discos-usb/discos-usb_0.6.0-1_amd64.deb
+Size: 7151012
+MD5sum: b1e923d40bb619ee90f1efdb620a6390
+SHA1: 1230cdd1f5e074d7d5916f10fd01cbcc2f664ba2
+SHA256: 82821f1e85e79438aa168dc8329752875c03405ce2eb587c4e19d1ccc823df71
+Section: utils
+Priority: optional
+Description: DiscosControl para particiones y medios USB
+ Interfaz PySide6 para Ubuntu 26.04 de 64 bits.
+ Cola de operaciones GParted en USB desmontadas: crear, eliminar,
+ formatear, redimensionar, tablas GPT/MBR, reparar y etiquetar.
+ Escritura verificada de ISO hibridas Linux y preparacion Windows UEFI
+ x64 GPT/FAT32 con division WIM y ajustes regionales para ISO compatibles.
+ Movimiento, BIOS Windows y personalizaciones pendientes de validar
+ permanecen deshabilitados.
+
